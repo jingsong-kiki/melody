@@ -1,0 +1,7 @@
+{
+  "name": "melody",
+  "version": "0.1.0",
+  "description": "事项卡。发起人创建，接收人在收件箱处理。钩子只提醒编号、标题和发起人。",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}
